@@ -8,15 +8,15 @@
 
 The **Piloterr Google Ads Transparency Scraper API** lets you extract public data from Google Ads Transparency as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Google Ads Transparency Ad API** — Get one Google Ads Transparency creative by URL: dates, impressions, platforms, regions, and the text read from the preview image (200 credits).
-- **Google Ads Transparency Search API** — Search the Google Ads Transparency Center by domain, advertiser, region, format, platform, and date.
+- **Google Ads Transparency Ad API** — Google Ads Transparency ad API: get one creative by URL, with advertiser, format, dates, impressions, platforms, regions and the text on the image.
+- **Google Ads Transparency Search API** — Search the Google Ads Transparency Center by domain, advertiser, region, format, platform or date, with creative cards, preview images and pagination.
 
 Use it for SEO rank tracking, SERP monitoring, ad intelligence, market research or grounding LLM answers with fresh search results.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Google Ads Transparency Ad API](#google-ads-transparency-ad-api) | `/v2/googleadstransparency/ad` | 200 | Get one Google Ads Transparency creative by URL |
-| [Google Ads Transparency Search API](#google-ads-transparency-search-api) | `/v2/googleadstransparency/search` | 200 | Search the Google Ads Transparency Center by domain, advertiser, region, format, platform, and date. Returns creative cards and pagination (200 credits). |
+| [Google Ads Transparency Ad API](#google-ads-transparency-ad-api) | `/v2/googleadstransparency/ad` | 200 | Google Ads Transparency ad API |
+| [Google Ads Transparency Search API](#google-ads-transparency-search-api) | `/v2/googleadstransparency/search` | 200 | Search the Google Ads Transparency Center by domain, advertiser, region, format, platform or date, with creative cards, preview images and pagination. |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Google Ads Transparency Ad API
 
-Get one Google Ads Transparency creative by URL: dates, impressions, platforms, regions, and the text read from the preview image (200 credits).
+Google Ads Transparency ad API: get one creative by URL, with advertiser, format, dates, impressions, platforms, regions and the text on the image.
 
 `GET | POST https://api.piloterr.com/v2/googleadstransparency/ad` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -210,7 +210,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Google Ads Transparency Search API
 
-Search the Google Ads Transparency Center by domain, advertiser, region, format, platform, and date. Returns creative cards and pagination (200 credits).
+Search the Google Ads Transparency Center by domain, advertiser, region, format, platform or date, with creative cards, preview images and pagination.
 
 `GET | POST https://api.piloterr.com/v2/googleadstransparency/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
